@@ -175,7 +175,7 @@ export function useStrapi() {
             notes: payload.customer.notes || '',
             items: payload.items,
             totalAmount: payload.totalAmount,
-            status: 'nieuw',
+            orderStatus: 'nieuw',
           },
         },
       })

@@ -71,7 +71,7 @@ Wanneer een bezoeker het bestelformulier op `/afrekenen` invult, stuurt de front
 | `notes` | Text (Long) | Nee | Optionele opmerking van de klant |
 | `items` | JSON | Ja | Lijst van bestelde items incl. `sku`, `name`, `brand`, `size`, `quantity`, `unitPrice` |
 | `totalAmount` | Decimal | Ja | Totaalwaarde van de bestelling |
-| `status` | Enumeration | Nee | Bijv. `nieuw`, `in_behandeling`, `afgerond` |
+| `orderStatus` | Enumeration | Nee | Bijv. `nieuw`, `in_behandeling`, `afgerond`, `geannuleerd` |
 
 ---
 
