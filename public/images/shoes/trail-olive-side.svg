@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="trail-olive Zijaanzicht">
+  <rect width="720" height="540" fill="#f3f5f1" />
+  
+      <ellipse cx="366" cy="434" rx="220" ry="18" fill="#0f172a" opacity="0.08" />
+      
+        <path d="M168 272 C198 278 232 306 276 304 C312 302 332 256 362 252 L475 310 C532 330 568 348 570 382 L162 382 Z" fill="#3f4f36" />
+        <path d="M158 382 L572 382 L566 414 L162 414 Z" fill="#1f2937" />
+        <path d="M165 414 L182 426 L202 414 L222 426 L242 414 L262 426 L282 414 L302 426 L322 414 L342 426 L362 414 L382 426 L402 414 L422 426 L442 414 L462 426 L482 414 L502 426 L522 414 L542 426 L562 414" fill="none" stroke="#1f2937" stroke-width="8" stroke-linejoin="round" />
+        <path d="M250 342 L355 318 L430 356" fill="none" stroke="#849b74" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      
+    
+  <text x="36" y="504" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#64748b" letter-spacing="0.04em">PLACEHOLDER · ZIJAANZICHT</text>
+</svg>

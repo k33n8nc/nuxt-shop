@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="dress-cognac Zijaanzicht">
+  <rect width="720" height="540" fill="#faf6f2" />
+  
+      <ellipse cx="366" cy="434" rx="220" ry="18" fill="#0f172a" opacity="0.08" />
+      
+        <path d="M165 305 L245 305 L310 262 L390 295 L535 340 C568 350 582 368 575 388 L560 398 L165 398 Z" fill="#8c4a27" />
+        <path d="M165 398 L572 398 L565 416 L285 416 L275 426 L165 426 Z" fill="#291a12" />
+        <path d="M350 284 L415 316" stroke="#5c2e16" stroke-width="5" stroke-linecap="round"/>
+        <path d="M445 315 C460 345 458 375 442 398" fill="none" stroke="#5c2e16" stroke-width="3" opacity="0.7"/>
+      
+    
+  <text x="36" y="504" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#64748b" letter-spacing="0.04em">PLACEHOLDER · ZIJAANZICHT</text>
+</svg>

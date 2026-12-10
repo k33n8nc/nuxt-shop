@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="loafer-sand Zijaanzicht">
+  <rect width="720" height="540" fill="#f8f6f2" />
+  
+      <ellipse cx="366" cy="434" rx="220" ry="18" fill="#0f172a" opacity="0.08" />
+      
+        <path d="M175 315 C190 295 235 292 275 318 C318 345 352 308 395 292 L525 332 C558 342 572 365 562 394 L175 394 Z" fill="#b5a085" />
+        <path d="M175 394 L564 394 L558 416 L180 416 Z" fill="#d9ccb8" />
+        <rect x="345" y="302" width="58" height="26" rx="10" transform="rotate(14 374 315)" fill="#8c765c" />
+      
+    
+  <text x="36" y="504" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#64748b" letter-spacing="0.04em">PLACEHOLDER · ZIJAANZICHT</text>
+</svg>

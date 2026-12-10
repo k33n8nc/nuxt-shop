@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="runner-stone Zijaanzicht">
+  <rect width="720" height="540" fill="#f5f5f4" />
+  
+      <ellipse cx="366" cy="434" rx="220" ry="18" fill="#0f172a" opacity="0.08" />
+      
+        <path d="M170 278 C202 288 242 315 282 308 C318 302 338 258 366 254 L485 314 C538 332 572 350 572 378 L162 378 Z" fill="#57534e" />
+        <path d="M154 378 C290 378 440 374 576 368 L570 408 C450 424 285 422 158 408 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" />
+        <path d="M245 346 C310 346 370 315 445 338" fill="none" stroke="#d6d3d1" stroke-width="12" stroke-linecap="round" />
+        <line x1="378" y1="276" x2="408" y2="290" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+        <line x1="402" y1="292" x2="432" y2="306" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+      
+    
+  <text x="36" y="504" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#64748b" letter-spacing="0.04em">PLACEHOLDER · ZIJAANZICHT</text>
+</svg>
