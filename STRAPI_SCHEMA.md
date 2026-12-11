@@ -35,7 +35,7 @@ Maak in Strapi Admin onder **Content-Type Builder** de volgende 4 Collection Typ
 | --- | --- | --- | --- |
 | `sku` | Text (Short, Unique) | Ja | **Uniek artikel-ID**, bijv. `SP-NKE-001` |
 | `name` | Text (Short) | Ja | Modelnaam, bijv. `Air Max Essential` |
-| `slug` | UID (attached to `name`) | Ja | URL-slug |
+| `slug` | UID (attached to `sku`) | Ja | URL-slug (automatisch gekopieerd vanuit `sku`) |
 | `brand` | Relation (Many-to-One → Brand) | Ja | Koppeling met merk |
 | `category` | Relation (Many-to-One → Category) | Ja | Koppeling met categorie |
 | `gender` | Enumeration | Ja | Waarden: `heren`, `dames`, `unisex`, `kinderen` |
