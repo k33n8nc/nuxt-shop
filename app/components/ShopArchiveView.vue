@@ -61,6 +61,7 @@ const brandSearch = ref('')
 const isMobileFilterOpen = ref(false)
 const filterDialogRef = ref<HTMLDialogElement | null>(null)
 const filterSheetRef = ref<HTMLElement | null>(null)
+const resultsSectionRef = ref<HTMLElement | null>(null)
 
 // Synchroniseer terug als gebruiker via mega menu of browser history navigeert
 watch(
@@ -152,6 +153,25 @@ function pushQuery(resetPage = true) {
   if (page.value > 1) query.page = String(page.value)
 
   router.replace({ path: route.path, query })
+}
+
+function scrollToResultsTop() {
+  if (!import.meta.client) return
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  const behavior: ScrollBehavior = prefersReduced ? 'instant' : 'smooth'
+  if (resultsSectionRef.value) {
+    resultsSectionRef.value.scrollIntoView({ behavior, block: 'start' })
+  } else {
+    window.scrollTo({ top: 0, behavior })
+  }
+}
+
+function goToPage(nextPage: number) {
+  page.value = nextPage
+  pushQuery(false)
+  nextTick(() => {
+    scrollToResultsTop()
+  })
 }
 
 function resetFilters() {
@@ -469,7 +489,7 @@ const pricePresets = [
       </aside>
 
       <!-- Resultaten kolom -->
-      <section class="lg:col-span-9" aria-label="Schoenenoverzicht">
+      <section ref="resultsSectionRef" class="scroll-mt-28 lg:col-span-9" aria-label="Schoenenoverzicht">
         <!-- Toolbar -->
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-gray-100 pb-4">
           <div class="flex items-center gap-3">
@@ -569,10 +589,7 @@ const pricePresets = [
             type="button"
             :disabled="page <= 1"
             class="rounded-md border border-gray-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-40"
-            @click="
-              page--;
-              pushQuery(false)
-            "
+            @click="goToPage(page - 1)"
           >
             Vorige
           </button>
@@ -585,10 +602,7 @@ const pricePresets = [
             type="button"
             :disabled="page >= result.totalPages"
             class="rounded-md border border-gray-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-40"
-            @click="
-              page++;
-              pushQuery(false)
-            "
+            @click="goToPage(page + 1)"
           >
             Volgende
           </button>
